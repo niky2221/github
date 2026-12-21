@@ -13,5 +13,3 @@
 ## Kubernetes
 
 ## Jenkins
-
-## Monitoring

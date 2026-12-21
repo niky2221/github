@@ -2,6 +2,4 @@
 
 ## Linux 
 
-## Shell_script
-
-## Ansible
+## Shell 
